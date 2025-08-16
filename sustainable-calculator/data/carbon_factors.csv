@@ -1,0 +1,8 @@
+category,activity,factor,unit
+food,vegan,1.5,tonnes/year
+food,vegetarian,1.7,tonnes/year
+food,average,2.5,tonnes/year
+food,meat_heavy,3.3,tonnes/year
+energy,electricity,0.351,kg/kWh
+energy,natural_gas,5.3,kg/therm
+transportation,car,0.304,kg/mile

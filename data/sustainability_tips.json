@@ -1,0 +1,14 @@
+{
+  "food": [
+    "Try more plant-based meals to lower your food footprint!",
+    "Reducing meat and dairy can make a big impact on your carbon emissions."
+  ],
+  "energy": [
+    "Switch to LED bulbs and unplug devices to save energy!",
+    "Consider renewable energy sources for your home."
+  ],
+  "transportation": [
+    "Carpool, bike, or use public transport to reduce your travel emissions!",
+    "Plan trips efficiently to minimize driving miles."
+  ]
+}
